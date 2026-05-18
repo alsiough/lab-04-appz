@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PlacesApp.BLL/PlacesApp.BLL.csproj" />
+  <Project Path="PlacesApp.DAL/PlacesApp.DAL.csproj" />
+  <Project Path="PlacesAppPL/PlacesAppPL.csproj" />
+</Solution>
